@@ -1,0 +1,56 @@
+{
+  "name": "csv-cleaner",
+  "title": "CSV Cleaner",
+  "category": "Developer Tools",
+  "tagline": "Clean messy CSV files before importing them into another system.",
+  "description": "A browser-first CSV cleanup utility for duplicate rows, whitespace, inconsistent headers, and malformed records.",
+  "problem": "Analysts and developers waste time cleaning inconsistent spreadsheet exports before importing or analyzing them.",
+  "idea": "Preview the dataset, select cleanup operations, inspect a change summary, and export a cleaned file without uploading business data.",
+  "users": [
+    "Analysts and operations teams",
+    "Developers importing data",
+    "Small businesses managing spreadsheet exports"
+  ],
+  "features": [
+    "Preview rows, columns, and detected delimiters.",
+    "Trim whitespace and normalize headers.",
+    "Remove exact duplicate rows or selected duplicate keys.",
+    "Flag malformed rows and inconsistent column counts.",
+    "Show a before/after summary and export a cleaned CSV."
+  ],
+  "stack": [
+    "TypeScript + React + Vite — interface",
+    "PapaParse — CSV parsing",
+    "Web Workers — large-file processing",
+    "Vitest — transformation tests",
+    "Playwright — import/export tests"
+  ],
+  "privacy": "Process data locally in the browser. Do not send CSV contents to analytics or remote AI services. Avoid automatically deleting rows; show a preview and require user confirmation.",
+  "milestones": [
+    "CSV preview and basic cleanup actions",
+    "Duplicate detection and malformed-row report",
+    "Large-file processing and transformation recipes"
+  ],
+  "first_issues": [
+    "Add delimiter detection with manual override",
+    "Create a duplicate-row preview",
+    "Add a transformation summary before export"
+  ],
+  "topics": [
+    "csv",
+    "data-cleaning",
+    "developer-tools",
+    "browser-tools",
+    "open-source"
+  ],
+  "language": "TypeScript",
+  "setup": "Node.js 20+ and npm",
+  "commands": "npm install\nnpm run dev\nnpm test",
+  "structure": [
+    "src/parser/ — CSV ingestion",
+    "src/transform/ — cleanup operations",
+    "src/preview/ — diff and row review",
+    "src/workers/ — large-file processing",
+    "tests/ — transformation fixtures"
+  ]
+}
